@@ -1,0 +1,9 @@
+Part_ID,Part_Name,Revision,Material,Design_Status,Plant
+P101,Brake Caliper,A,Aluminum,Released,Pune
+P101,Brake Caliper,B,Steel Alloy,Released,Pune
+P102,Gear Shaft,A,Carbon Steel,Released,Pune
+P103,Engine Mount,A,Cast Iron,Chakan
+P104,Valve Housing,A,Aluminum,In Review,Chakan
+P105,Steering Knuckle,A,Forged Steel,Released,Nashik
+P106,Turbo Bracket,A,Stainless Steel,Released,Nashik
+
